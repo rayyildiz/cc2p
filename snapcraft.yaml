@@ -28,6 +28,7 @@ website: https://rayyildiz.com/projects/cc2p/
 source-code: https://github.com/rayyildiz/cc2p
 issues: https://github.com/rayyildiz/cc2p/issues/new
 license: MIT
+icon: docs/assets/cc2p-logo-snap.png
 contact: https://github.com/rayyildiz/cc2p
 
 architectures:
