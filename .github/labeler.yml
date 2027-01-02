@@ -39,4 +39,7 @@ rust:
           - '**/*.rs'
 
 feature:
-  - head-branch: [ '^feature', 'feature' ]
+  - head-branch: [ '^feature', 'feature','feat','^feat' ]
+
+bug:
+    - head-branch: [ '^hotfix', 'hotfix','bug','^bug' ]
